@@ -15,3 +15,31 @@ Soluções:
 [A](https://codeforces.com/contest/1549/submission/126565522),
 [B](https://codeforces.com/contest/1549/submission/126566284),
 [C](https://codeforces.com/contest/1549/submission/126569114)
+
+## 21/08/21
+### Resolução do problema [ Cherry](https://codeforces.com/contest/1554/problem/A) [(Solução)](https://codeforces.com/contest/1554/submission/126634790) (~15min)
+
+### Simulação do contest [2020-2021 ICPC - Gran Premio de Mexico - Repechaje](https://codeforces.com/gym/102966) (~5h)  _[Treino em time]_
+
+[A. Atsa's Checkers Board](https://codeforces.com/gym/102966/problem/A)
+
+[C. CLETS Patrols](https://codeforces.com/gym/102966/problem/C)
+
+[D. Determine the Winner Marshaland](https://codeforces.com/gym/102966/problem/D)
+
+[E. Enterprise Recognition Program](https://codeforces.com/gym/102966/problem/E)
+
+[G. Goombas Colliding](https://codeforces.com/gym/102966/problem/G)
+
+[H. Hamsters Training](https://codeforces.com/gym/102966/problem/H)
+
+[J. Just Turn the Wheels!](https://codeforces.com/gym/102966/problem/J)
+
+[K. Kitchen Waste](https://codeforces.com/gym/102966/problem/K)
+
+[L. Lets Count Factors](https://codeforces.com/gym/102966/problem/L)
+
+Soluções: _não consegui pegar link público para as soluções_
+
+É possível ver nas [standings](https://codeforces.com/gym/102966/standings) que (no momento) estamos em 57.
+
