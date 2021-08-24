@@ -52,8 +52,6 @@ Soluções: _não consegui pegar link público para as soluções_
 
 [B. Two Tables](https://codeforces.com/contest/1555/problem/B)
 
-[Educational Codeforces Round 112 (Div.2)](https://codeforces.com/contest/1555).
-
 Soluções: [A](https://codeforces.com/contest/1555/submission/126722293), [B](https://codeforces.com/contest/1555/submission/126723419).
 
 ## Tempo treinando na semana: _8h30min_
