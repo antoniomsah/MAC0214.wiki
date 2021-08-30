@@ -65,7 +65,7 @@ Soluções: [A](https://codeforces.com/contest/1555/submission/126722293), [B](h
 Solução: [C](https://codeforces.com/contest/1555/submission/126796913)
 
 ## 24/08/2021
-### Resolução dos problemas (~1h30min)
+### Participação no contest [Codeforces Round #740 (Div.2)](https://codeforces.com/contest/1561) (~2h30min)
 
 [A. Symple Strange Sort](https://codeforces.com/contest/1561/problem/A)
 
@@ -167,3 +167,6 @@ Solução: [B](https://codeforces.com/contest/1556/submission/127396891).
 [C1. Gold Mine - Chapter 1](https://www.facebook.com/codingcompetitions/hacker-cup/2021/qualification-round/problems/C1)
 
 Soluções: _não consegui pegar um link público das soluções_
+
+## Tempo treinando na semana: 22h20min
+## Tempo total: 30h50min
