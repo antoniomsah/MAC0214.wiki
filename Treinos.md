@@ -97,3 +97,26 @@ Soluções: [A](https://codeforces.com/contest/1561/submission/126882504), [B](h
 [M. Two Operations](https://codeforces.com/gym/102263/problem/M)
 
 Soluções: [A](https://codeforces.com/gym/102263/submission/127003977), [B](https://codeforces.com/gym/102263/submission/127004364), [C](https://codeforces.com/gym/102263/submission/127005691), [D](https://codeforces.com/gym/102263/submission/127007191), [G](https://codeforces.com/gym/102263/submission/127006552), [H](https://codeforces.com/gym/102263/submission/127006219), [I](https://codeforces.com/gym/102263/submission/127008380), [J](https://codeforces.com/gym/102263/submission/127006672), [M](https://codeforces.com/gym/102263/submission/127004836).
+
+## 26/08/2021
+### Participação no contest [Codeforces Round #741 (Div.2) ](https://codeforces.com/contest/1562) (~2h30m)
+
+[A. The Miracle and the Sleeper](https://codeforces.com/contest/1562/problem/A)
+
+[B. Scenes From a Memory](https://codeforces.com/contest/1562/problem/B)
+
+Soluções: [A](https://codeforces.com/contest/1562/submission/127061175), [B](https://codeforces.com/contest/1562/submission/127097096).
+
+### Simulação do contest [Codeforces Round #719](https://codeforces.com/contest/1520) (~2h30min)
+
+[A. Do Not Be Distracted!](https://codeforces.com/contest/1520/problem/A)
+
+[B. Ordinary Numbers](https://codeforces.com/contest/1520/problem/B)
+
+[C. Not Adjacent Matrix](https://codeforces.com/contest/1520/problem/C)
+
+[D. Same Differences](https://codeforces.com/contest/1520/problem/D)
+
+[E. Arranging The Sheep](https://codeforces.com/contest/1520/problem/E)
+
+Soluções: [A](https://codeforces.com/contest/1520/submission/127148222), [B](https://codeforces.com/contest/1520/submission/127148788), [C](https://codeforces.com/contest/1520/submission/127149896), [D](https://codeforces.com/contest/1520/submission/127151484), [E](https://codeforces.com/contest/1520/submission/127152641).
