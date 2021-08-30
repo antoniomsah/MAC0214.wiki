@@ -65,3 +65,35 @@ Soluções: [A](https://codeforces.com/contest/1555/submission/126722293), [B](h
 [C. Coin Rows](https://codeforces.com/contest/1555/problem/C)
 
 Solução: [C](https://codeforces.com/contest/1555/submission/126796913)
+
+## 24/08/2021
+### Resolução dos problemas (~1h30min)
+
+[A. Symple Strange Sort](https://codeforces.com/contest/1561/problem/A)
+
+[C. Deep Down Below](https://codeforces.com/contest/1561/problem/C)
+
+Soluções: [A](https://codeforces.com/contest/1561/submission/126882504), [B](https://codeforces.com/contest/1561/submission/126896219)
+
+## 25/08/2021
+### Simulação do contest [ArabellaCPC 2019](https://codeforces.com/gym/102263) (~5h) _[Treino em time]_
+
+[A. Is it Easy?](https://codeforces.com/gym/102263/problem/A)
+
+[B. Road to Arabella](https://codeforces.com/gym/102263/problem/B)
+
+[C. Check The Text](https://codeforces.com/gym/102263/problem/C)
+
+[D. Meeting Bahosain](https://codeforces.com/gym/102263/problem/D)
+
+[G. Card Game](https://codeforces.com/gym/102263/problem/G)
+
+[H. Steaks](https://codeforces.com/gym/102263/problem/H)
+
+[I. Bashar and Hamada](https://codeforces.com/gym/102263/problem/I)
+
+[J. Thanos Power](https://codeforces.com/gym/102263/problem/J)
+
+[M. Two Operations](https://codeforces.com/gym/102263/problem/M)
+
+Soluções: [A](https://codeforces.com/gym/102263/submission/127003977), [B](https://codeforces.com/gym/102263/submission/127004364), [C](https://codeforces.com/gym/102263/submission/127005691), [D](https://codeforces.com/gym/102263/submission/127007191), [G](https://codeforces.com/gym/102263/submission/127006552), [H](https://codeforces.com/gym/102263/submission/127006219), [I](https://codeforces.com/gym/102263/submission/127008380), [J](https://codeforces.com/gym/102263/submission/127006672), [M](https://codeforces.com/gym/102263/submission/127004836).
