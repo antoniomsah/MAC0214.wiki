@@ -162,7 +162,7 @@ Solução: [B](https://codeforces.com/contest/1556/submission/127396891).
 
 [A2. Consistency - Chapter 2](https://www.facebook.com/codingcompetitions/hacker-cup/2021/qualification-round/problems/A2)
 
-[B. Xs and Os](https://www.facebook.com/codingcompetitions/hacker-cup/2021/qualification-round/problems/B), 
+[B. Xs and Os](https://www.facebook.com/codingcompetitions/hacker-cup/2021/qualification-round/problems/B)
 
 [C1. Gold Mine - Chapter 1](https://www.facebook.com/codingcompetitions/hacker-cup/2021/qualification-round/problems/C1)
 
