@@ -97,7 +97,7 @@ Soluções: [A](https://codeforces.com/contest/1561/submission/126882504), [B](h
 Soluções: [A](https://codeforces.com/gym/102263/submission/127003977), [B](https://codeforces.com/gym/102263/submission/127004364), [C](https://codeforces.com/gym/102263/submission/127005691), [D](https://codeforces.com/gym/102263/submission/127007191), [G](https://codeforces.com/gym/102263/submission/127006552), [H](https://codeforces.com/gym/102263/submission/127006219), [I](https://codeforces.com/gym/102263/submission/127008380), [J](https://codeforces.com/gym/102263/submission/127006672), [M](https://codeforces.com/gym/102263/submission/127004836).
 
 ## 26/08/2021
-### Participação no contest [Codeforces Round #741 (Div.2) ](https://codeforces.com/contest/1562) (~2h30m)
+### Participação no contest [Codeforces Round #741 (Div.2) ](https://codeforces.com/contest/1562) (~2h15m)
 
 [A. The Miracle and the Sleeper](https://codeforces.com/contest/1562/problem/A)
 
@@ -168,5 +168,5 @@ Solução: [B](https://codeforces.com/contest/1556/submission/127396891).
 
 Soluções: _não consegui pegar um link público das soluções_
 
-## Tempo treinando na semana: 22h20min
-## Tempo total: 30h50min
+## Tempo treinando na semana: 22h05min
+## Tempo total: 30h35min
