@@ -41,9 +41,7 @@ Soluções:
 
 [L. Lets Count Factors](https://codeforces.com/gym/102966/problem/L)
 
-Soluções: _não consegui pegar link público para as soluções_
-
-É possível ver nas [standings](https://codeforces.com/gym/102966/standings) que (no momento) estamos em 57.
+Soluções: [A](https://codeforces.com/gym/102966/submission/126653791), [C](https://codeforces.com/gym/102966/submission/126644483), [D](https://codeforces.com/gym/102966/submission/126652758), [E](https://codeforces.com/gym/102966/submission/126651968), [G](https://codeforces.com/gym/102966/submission/126646076), [H](https://codeforces.com/gym/102966/submission/126645738), [J](https://codeforces.com/gym/102966/submission/126650791), [K](https://codeforces.com/gym/102966/submission/126644516), [L](https://codeforces.com/gym/102966/submission/126643630).
 
 ## 22/08/2021
 ### Resolução dos problemas: (~50min)
@@ -107,7 +105,7 @@ Soluções: [A](https://codeforces.com/gym/102263/submission/127003977), [B](htt
 
 Soluções: [A](https://codeforces.com/contest/1562/submission/127061175), [B](https://codeforces.com/contest/1562/submission/127097096).
 
-### Simulação do contest [Codeforces Round #719](https://codeforces.com/contest/1520) (~2h30min)
+### Simulação do contest [Codeforces Round #719 (Div.3)](https://codeforces.com/contest/1520) (~2h30min)
 
 [A. Do Not Be Distracted!](https://codeforces.com/contest/1520/problem/A)
 
@@ -120,3 +118,52 @@ Soluções: [A](https://codeforces.com/contest/1562/submission/127061175), [B](h
 [E. Arranging The Sheep](https://codeforces.com/contest/1520/problem/E)
 
 Soluções: [A](https://codeforces.com/contest/1520/submission/127148222), [B](https://codeforces.com/contest/1520/submission/127148788), [C](https://codeforces.com/contest/1520/submission/127149896), [D](https://codeforces.com/contest/1520/submission/127151484), [E](https://codeforces.com/contest/1520/submission/127152641).
+
+## 27/08/2021
+### Resolução de problemas da [Facebook Hacker Cup - Qualification Round](https://www.facebook.com/codingcompetitions/hacker-cup) (~20min)
+
+[A1. Consistency - Chapter 1](https://www.facebook.com/codingcompetitions/hacker-cup/2021/qualification-round/problems/A1)
+
+Solução: _não consegui pegar o link público das soluções_
+
+## 28/08/2021
+### Simulação do contest [Southern and Volga Russia Qualifier 2019-2020](https://codeforces.com/gym/102348) (~4h) _[Treino em time]_
+
+[A. Yellow Cards](https://codeforces.com/gym/102348/problem/A)
+
+[B. Interesting Vertices](https://codeforces.com/gym/102348/problem/B)
+
+[D. Ticket Game](https://codeforces.com/gym/102348/problem/D)
+
+[F. The Number of Products](https://codeforces.com/gym/102348/problem/F)
+
+[G. Swap Letters](https://codeforces.com/gym/102348/problem/G)
+
+[K. Moonbound](https://codeforces.com/gym/102348/problem/K)
+
+[L. Printer](https://codeforces.com/gym/102348/problem/L)
+
+Soluções: [A](https://codeforces.com/gym/102348/submission/127280947), [B](https://codeforces.com/gym/102348/submission/127286589), [D](https://codeforces.com/gym/102348/submission/127288803), [F](https://codeforces.com/gym/102348/submission/127282331), [G](https://codeforces.com/gym/102348/submission/127286945), [K](https://codeforces.com/gym/102348/submission/127287095), [L](https://codeforces.com/gym/102348/submission/127284890).
+
+## 28/08/2021
+### Participação no contest [Deltix Round, Summer 2021 (Div1 + Div2)](https://codeforces.com/contest/1556) (~2h30min)
+
+[A. A Variety of Operations](https://codeforces.com/contest/1556/problem/A)
+
+Solução: [A](https://codeforces.com/contest/1556/submission/127337490)
+
+### Upsolving do contest [Deltix Round, Summer 2021 (Div1 + Div2)](https://codeforces.com/contest/1556) (~30min)
+
+[B. Take Your Places!](https://codeforces.com/contest/1556/problem/B)
+
+Solução: [B](https://codeforces.com/contest/1556/submission/127396891).
+
+### Resolução de problemas da [Facebook Hacker Cup - Qualification Round](https://www.facebook.com/codingcompetitions/hacker-cup) (~2h)
+
+[A2. Consistency - Chapter 2](https://www.facebook.com/codingcompetitions/hacker-cup/2021/qualification-round/problems/A2)
+
+[B. Xs and Os](https://www.facebook.com/codingcompetitions/hacker-cup/2021/qualification-round/problems/B), 
+
+[C1. Gold Mine - Chapter 1](https://www.facebook.com/codingcompetitions/hacker-cup/2021/qualification-round/problems/C1)
+
+Soluções: _não consegui pegar um link público das soluções_
