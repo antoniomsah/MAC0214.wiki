@@ -173,9 +173,9 @@ Soluções: _não consegui pegar um link público das soluções_
 
 # Semana 3
 
-## 08/09/2021
+# 08/09/2021
 
-# Participação no contest [Educational Codeforces Round #113 (Div. 2)](https://codeforces.com/contest/1569) (~2h)
+## Participação no contest [Educational Codeforces Round #113 (Div. 2)](https://codeforces.com/contest/1569) (~2h)
 
 [A. Balanced Substring](https://codeforces.com/contest/1569/problem/A)
 
