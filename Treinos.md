@@ -170,3 +170,15 @@ Soluções: _não consegui pegar um link público das soluções_
 
 ## Tempo treinando na semana: 22h05min
 ## Tempo total: 30h35min
+
+# Semana 3
+
+## 08/09/2021
+
+# Participação no contest [Educational Codeforces Round #113 (Div. 2)](https://codeforces.com/contest/1569) (~2h)
+
+[A. Balanced Substring](https://codeforces.com/contest/1569/problem/A)
+
+[B. Chess Tournament](https://codeforces.com/contest/1569/problem/B)
+
+Soluções: [A](https://codeforces.com/contest/1569/submission/128243845), [B](https://codeforces.com/contest/1569/submission/128256753).
