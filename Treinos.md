@@ -145,7 +145,7 @@ Solução: _não consegui pegar o link público das soluções_
 
 Soluções: [A](https://codeforces.com/gym/102348/submission/127280947), [B](https://codeforces.com/gym/102348/submission/127286589), [D](https://codeforces.com/gym/102348/submission/127288803), [F](https://codeforces.com/gym/102348/submission/127282331), [G](https://codeforces.com/gym/102348/submission/127286945), [K](https://codeforces.com/gym/102348/submission/127287095), [L](https://codeforces.com/gym/102348/submission/127284890).
 
-## 28/08/2021
+## 29/08/2021
 ### Participação no contest [Deltix Round, Summer 2021 (Div1 + Div2)](https://codeforces.com/contest/1556) (~2h30min)
 
 [A. A Variety of Operations](https://codeforces.com/contest/1556/problem/A)
@@ -173,9 +173,46 @@ Soluções: _não consegui pegar um link público das soluções_
 
 # Semana 3
 
-# 08/09/2021
+##
 
-## Participação no contest [Educational Codeforces Round #113 (Div. 2)](https://codeforces.com/contest/1569) (~2h)
+### Simulação do contest [The 15th Chinese Northeast Collegiate Programming Contest](https://codeforces.com/gym/103145) (~5h) _[Treino em time]_
+
+[A. Matrix](https://codeforces.com/gym/103145/problem/A)
+
+[E. Easy Math Problem](https://codeforces.com/gym/103145/problem/E)
+
+[I. Takeaway](https://codeforces.com/gym/103145/problem/I)
+
+[K. City](https://codeforces.com/gym/103145/problem/K)
+
+[M. Master of Shuangpin](https://codeforces.com/gym/103145/problem/M)
+
+Soluções: [A](https://codeforces.com/gym/103145/submission/127652828), [E](https://codeforces.com/gym/103145/submission/127650933), [I](https://codeforces.com/gym/103145/submission/127649518), [K](https://codeforces.com/gym/103145/submission/127650584), [M](https://codeforces.com/gym/103145/submission/127652515).
+
+## 04/09/2021
+
+### Simulação do contest [2020 ICPC Gran Premio de Mexico](https://codeforces.com/gym/102890) (~5h) _[Treino em time]_
+
+[C. Counting triangles](https://codeforces.com/gym/102890/problem/C)
+
+[D. Debugging the network](https://codeforces.com/gym/102890/problem/D)
+
+[G. Gold Fever](https://codeforces.com/gym/102890/problem/G)
+
+[I. Is this the best deal?](https://codeforces.com/gym/102890/problem/I)
+
+[L. Let's count words](https://codeforces.com/gym/102890/problem/L)
+
+Soluções: [C](https://codeforces.com/gym/102890/submission/127861845), [D](https://codeforces.com/gym/102890/submission/127862616), [G](https://codeforces.com/gym/102890/submission/127870381), [I](https://codeforces.com/gym/102890/submission/127860774), [L](https://codeforces.com/gym/102890/submission/127862244).
+
+## Tempo treinando na semana: 10h
+## Tempo total: 40h35min
+
+# Semana 4
+
+## 08/09/2021
+
+### Participação no contest [Educational Codeforces Round #113 (Div. 2)](https://codeforces.com/contest/1569) (~2h)
 
 [A. Balanced Substring](https://codeforces.com/contest/1569/problem/A)
 
