@@ -219,3 +219,13 @@ Soluções: [C](https://codeforces.com/gym/102890/submission/127861845), [D](htt
 [B. Chess Tournament](https://codeforces.com/contest/1569/problem/B)
 
 Soluções: [A](https://codeforces.com/contest/1569/submission/128243845), [B](https://codeforces.com/contest/1569/submission/128256753).
+
+## 11/09/2021
+
+### Participação no [Facebook Hacker Cup - Round 1](https://www.facebook.com/codingcompetitions/hacker-cup/2021/round-1) (~1h)
+
+[A1. Weak Typing - Chapter 1](https://www.facebook.com/codingcompetitions/hacker-cup/2021/round-1/problems/A1)
+
+[B. Traffic Control](https://www.facebook.com/codingcompetitions/hacker-cup/2021/round-1/problems/B)
+
+Soluções: _não consegui pegar um link público das soluções_
