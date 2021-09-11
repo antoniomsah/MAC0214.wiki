@@ -173,7 +173,7 @@ Soluções: _não consegui pegar um link público das soluções_
 
 # Semana 3
 
-##
+## 01/09/2021
 
 ### Simulação do contest [The 15th Chinese Northeast Collegiate Programming Contest](https://codeforces.com/gym/103145) (~5h) _[Treino em time]_
 
