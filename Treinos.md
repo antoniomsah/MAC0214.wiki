@@ -4,7 +4,7 @@
 
 ## 20/08/21
 
-### Simulação do [Codeforces Round #736](https://codeforces.com/contest/1549) (~2h25min)
+### Simulação do [Codeforces Round #736](https://codeforces.com/contest/1549) (~2h25m)
 Foram resolvidos três problemas:
 
 [A. Gregor and Cryptography](https://codeforces.com/contest/1549/problem/A)
@@ -44,7 +44,7 @@ Soluções:
 Soluções: [A](https://codeforces.com/gym/102966/submission/126653791), [C](https://codeforces.com/gym/102966/submission/126644483), [D](https://codeforces.com/gym/102966/submission/126652758), [E](https://codeforces.com/gym/102966/submission/126651968), [G](https://codeforces.com/gym/102966/submission/126646076), [H](https://codeforces.com/gym/102966/submission/126645738), [J](https://codeforces.com/gym/102966/submission/126650791), [K](https://codeforces.com/gym/102966/submission/126644516), [L](https://codeforces.com/gym/102966/submission/126643630).
 
 ## 22/08/2021
-### Resolução dos problemas: (~50min)
+### Resolução dos problemas: (~50m)
 
 [A. PizzaForces](https://codeforces.com/contest/1555/problem/A)
 
@@ -52,20 +52,20 @@ Soluções: [A](https://codeforces.com/gym/102966/submission/126653791), [C](htt
 
 Soluções: [A](https://codeforces.com/contest/1555/submission/126722293), [B](https://codeforces.com/contest/1555/submission/126723419).
 
-## Tempo treinando na semana: _8h30min_
-## Tempo total: _8h30min_
+## Tempo treinando na semana: _8h30m_
+## Tempo total: _8h30m_
 
 # Semana 2 
 
 ## 23/08/2021
-### Resolução do problema (~30min)
+### Resolução do problema (~30m)
 
 [C. Coin Rows](https://codeforces.com/contest/1555/problem/C)
 
 Solução: [C](https://codeforces.com/contest/1555/submission/126796913)
 
 ## 24/08/2021
-### Participação no contest [Codeforces Round #740 (Div.2)](https://codeforces.com/contest/1561) (~2h30min)
+### Participação no contest [Codeforces Round #740 (Div.2)](https://codeforces.com/contest/1561) (~2h30m)
 
 [A. Symple Strange Sort](https://codeforces.com/contest/1561/problem/A)
 
@@ -105,7 +105,7 @@ Soluções: [A](https://codeforces.com/gym/102263/submission/127003977), [B](htt
 
 Soluções: [A](https://codeforces.com/contest/1562/submission/127061175), [B](https://codeforces.com/contest/1562/submission/127097096).
 
-### Simulação do contest [Codeforces Round #719 (Div.3)](https://codeforces.com/contest/1520) (~2h30min)
+### Simulação do contest [Codeforces Round #719 (Div.3)](https://codeforces.com/contest/1520) (~2h30m)
 
 [A. Do Not Be Distracted!](https://codeforces.com/contest/1520/problem/A)
 
@@ -120,7 +120,7 @@ Soluções: [A](https://codeforces.com/contest/1562/submission/127061175), [B](h
 Soluções: [A](https://codeforces.com/contest/1520/submission/127148222), [B](https://codeforces.com/contest/1520/submission/127148788), [C](https://codeforces.com/contest/1520/submission/127149896), [D](https://codeforces.com/contest/1520/submission/127151484), [E](https://codeforces.com/contest/1520/submission/127152641).
 
 ## 27/08/2021
-### Resolução de problemas da [Facebook Hacker Cup - Qualification Round](https://www.facebook.com/codingcompetitions/hacker-cup) (~20min)
+### Resolução de problemas da [Facebook Hacker Cup - Qualification Round](https://www.facebook.com/codingcompetitions/hacker-cup) (~20m)
 
 [A1. Consistency - Chapter 1](https://www.facebook.com/codingcompetitions/hacker-cup/2021/qualification-round/problems/A1)
 
@@ -146,13 +146,13 @@ Solução: _não consegui pegar o link público das soluções_
 Soluções: [A](https://codeforces.com/gym/102348/submission/127280947), [B](https://codeforces.com/gym/102348/submission/127286589), [D](https://codeforces.com/gym/102348/submission/127288803), [F](https://codeforces.com/gym/102348/submission/127282331), [G](https://codeforces.com/gym/102348/submission/127286945), [K](https://codeforces.com/gym/102348/submission/127287095), [L](https://codeforces.com/gym/102348/submission/127284890).
 
 ## 29/08/2021
-### Participação no contest [Deltix Round, Summer 2021 (Div1 + Div2)](https://codeforces.com/contest/1556) (~2h30min)
+### Participação no contest [Deltix Round, Summer 2021 (Div1 + Div2)](https://codeforces.com/contest/1556) (~2h30m)
 
 [A. A Variety of Operations](https://codeforces.com/contest/1556/problem/A)
 
 Solução: [A](https://codeforces.com/contest/1556/submission/127337490)
 
-### Upsolving do contest [Deltix Round, Summer 2021 (Div1 + Div2)](https://codeforces.com/contest/1556) (~30min)
+### Upsolving do contest [Deltix Round, Summer 2021 (Div1 + Div2)](https://codeforces.com/contest/1556) (~30m)
 
 [B. Take Your Places!](https://codeforces.com/contest/1556/problem/B)
 
@@ -168,8 +168,8 @@ Solução: [B](https://codeforces.com/contest/1556/submission/127396891).
 
 Soluções: _não consegui pegar um link público das soluções_
 
-## Tempo treinando na semana: 22h05min
-## Tempo total: 30h35min
+## Tempo treinando na semana: _22h05m_
+## Tempo total: _30h35m_
 
 # Semana 3
 
@@ -205,8 +205,8 @@ Soluções: [A](https://codeforces.com/gym/103145/submission/127652828), [E](htt
 
 Soluções: [C](https://codeforces.com/gym/102890/submission/127861845), [D](https://codeforces.com/gym/102890/submission/127862616), [G](https://codeforces.com/gym/102890/submission/127870381), [I](https://codeforces.com/gym/102890/submission/127860774), [L](https://codeforces.com/gym/102890/submission/127862244).
 
-## Tempo treinando na semana: 10h
-## Tempo total: 40h35min
+## Tempo treinando na semana: _10h_
+## Tempo total: _40h35m_
 
 # Semana 4
 
@@ -229,3 +229,20 @@ Soluções: [A](https://codeforces.com/contest/1569/submission/128243845), [B](h
 [B. Traffic Control](https://www.facebook.com/codingcompetitions/hacker-cup/2021/round-1/problems/B)
 
 Soluções: _não consegui pegar um link público das soluções_
+
+## 12/09/2021
+
+### Participação no constest [Codeforces Global Round 16](https://codeforces.com/contest/1566) (~2h30m)
+
+[A. Median Maximization](https://codeforces.com/contest/1566/problem/A)
+
+[B. MIN-MEX Cut](https://codeforces.com/contest/1566/problem/B)
+
+[C. MAX-MEX Cut](https://codeforces.com/contest/1566/problem/C)
+
+[D1. Seating Arrangements (easy version)](https://codeforces.com/contest/1566/problem/D1)
+
+Soluções: [A](https://codeforces.com/contest/1566/submission/128597723), [B](https://codeforces.com/contest/1566/submission/128611191), [C](https://codeforces.com/contest/1566/submission/128631821), [D1](https://codeforces.com/contest/1566/submission/128638185).
+
+## Tempo treinando na semana: _5h30m_
+## Tempo total: _46h05m_
