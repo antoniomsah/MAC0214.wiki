@@ -268,3 +268,6 @@ Soluções: [A](https://codeforces.com/contest/1566/submission/128597723), [B](h
 [H. String Deletion](https://codeforces.com/gym/102791/problem/H)
 
 Soluções: [A](https://codeforces.com/gym/102791/submission/129095092), [B](https://codeforces.com/gym/102791/submission/129096269), [C](https://codeforces.com/gym/102791/submission/129098722), [D](https://codeforces.com/gym/102791/submission/129098777), [E](https://codeforces.com/gym/102791/submission/129102671), [F](https://codeforces.com/gym/102791/submission/129106142), [H](https://codeforces.com/gym/102791/submission/129109251).
+
+## Tempo treinando na semana: _4h_
+## Tempo total: _50h05m_
