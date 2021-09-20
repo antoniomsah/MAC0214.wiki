@@ -271,3 +271,15 @@ Soluções: [A](https://codeforces.com/gym/102791/submission/129095092), [B](htt
 
 ## Tempo treinando na semana: _4h_
 ## Tempo total: _50h05m_
+
+# Semana 6
+
+## Partipação no contest [Educational Codeforces Round 114 (Rated for Div.2)](https://codeforces.com/contest/1574) (~2h)
+
+[A. Regular Bracket Sequences](https://codeforces.com/contest/1574/problem/A)
+
+[B. Combinatorics Homework](https://codeforces.com/contest/1574/problem/B)
+
+[C. Slay the Dragon](https://codeforces.com/contest/1574/problem/C)
+
+Soluções: [A](https://codeforces.com/contest/1574/submission/129344855), [B](https://codeforces.com/contest/1574/submission/129366229), [C](https://codeforces.com/contest/1574/submission/129387720).
