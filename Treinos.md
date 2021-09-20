@@ -5,7 +5,6 @@
 ## 20/08/21
 
 ### Simulação do [Codeforces Round #736](https://codeforces.com/contest/1549) (~2h25m)
-Foram resolvidos três problemas:
 
 [A. Gregor and Cryptography](https://codeforces.com/contest/1549/problem/A)
 
@@ -274,7 +273,9 @@ Soluções: [A](https://codeforces.com/gym/102791/submission/129095092), [B](htt
 
 # Semana 6
 
-## Partipação no contest [Educational Codeforces Round 114 (Rated for Div.2)](https://codeforces.com/contest/1574) (~2h)
+## 20/09/2021
+
+### Partipação no contest [Educational Codeforces Round 114 (Rated for Div.2)](https://codeforces.com/contest/1574) (~2h)
 
 [A. Regular Bracket Sequences](https://codeforces.com/contest/1574/problem/A)
 
