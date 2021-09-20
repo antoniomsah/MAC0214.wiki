@@ -246,3 +246,25 @@ Soluções: [A](https://codeforces.com/contest/1566/submission/128597723), [B](h
 
 ## Tempo treinando na semana: _5h30m_
 ## Tempo total: _46h05m_
+
+# Semana 5
+
+## 17/09/2021
+
+### Simulação do contest [Southern and Volga Russia Qualifier 2020-2021](https://codeforces.com/gym/102791) (~4h) _[Treino em time]_
+
+[A. Christmas Ornaments](https://codeforces.com/gym/102791/problem/A)
+
+[B. Look At the Same One](https://codeforces.com/gym/102791/problem/B)
+
+[C. Number of Apartments](https://codeforces.com/gym/102791/problem/C)
+
+[D. Barrels](https://codeforces.com/gym/102791/problem/D)
+
+[E. Numbers of Whiteboard](https://codeforces.com/gym/102791/problem/E)
+
+[F. Deposit](https://codeforces.com/gym/102791/problem/F)
+
+[H. String Deletion](https://codeforces.com/gym/102791/problem/H)
+
+Soluções: [A](https://codeforces.com/gym/102791/submission/129095092), [B](https://codeforces.com/gym/102791/submission/129096269), [C](https://codeforces.com/gym/102791/submission/129098722), [D](https://codeforces.com/gym/102791/submission/129098777), [E](https://codeforces.com/gym/102791/submission/129102671), [F](https://codeforces.com/gym/102791/submission/129106142), [H](https://codeforces.com/gym/102791/submission/129109251).
