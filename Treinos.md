@@ -284,3 +284,27 @@ Soluções: [A](https://codeforces.com/gym/102791/submission/129095092), [B](htt
 [C. Slay the Dragon](https://codeforces.com/contest/1574/problem/C)
 
 Soluções: [A](https://codeforces.com/contest/1574/submission/129344855), [B](https://codeforces.com/contest/1574/submission/129366229), [C](https://codeforces.com/contest/1574/submission/129387720).
+
+### Simulação do contest [2021 ICPC Gran Premio de Mexico 1ra Fecha](https://codeforces.com/gym/103274) (~4h) _[Feito em time]_
+
+[A. Alien Crop Triangles](https://codeforces.com/gym/103274/problem/A)
+
+[C. Cypher Decypher](https://codeforces.com/gym/103274/problem/C)
+
+[E. Escape Room](https://codeforces.com/gym/103274/problem/E)
+
+[F. Fixing Subtitles](https://codeforces.com/gym/103274/problem/F)
+
+[G. Game of Baker](https://codeforces.com/gym/103274/problem/G)
+
+[H. HeatWave](https://codeforces.com/gym/103274/problem/H)
+
+[J. Just send the Email](https://codeforces.com/gym/103274/problem/I)
+
+[K. Kids at the Party](https://codeforces.com/gym/103274/problem/K)
+
+[L. Leonel and the powers of two](https://codeforces.com/gym/103274/problem/L)
+
+[M. Moon Dancers](https://codeforces.com/gym/103274/problem/M)
+
+Soluções: [A](https://codeforces.com/gym/103274/submission/129445429), [C](https://codeforces.com/gym/103274/submission/129442858), [E](https://codeforces.com/gym/103274/submission/129443606), [F](https://codeforces.com/gym/103274/submission/129444866), [G](https://codeforces.com/gym/103274/submission/129448118), [H](https://codeforces.com/gym/103274/problem/H), [J](https://codeforces.com/gym/103274/submission/129443425), [K](https://codeforces.com/gym/103274/submission/129443064], [L](https://codeforces.com/gym/103274/submission/129442923), [M](https://codeforces.com/gym/103274/submission/129444210)
